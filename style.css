@@ -1,0 +1,102 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-transform: capitalize;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+  display: grid;
+  place-content: center;
+  min-height: 100vh;
+  background-color: aqua;
+
+}
+.container{
+  background-color: rgb(245, 233, 166);
+  height:400px;
+  width:800px;
+  box-shadow: 0px 10px 10px 0px rgba(0,0,0,0.2);
+  border-radius: 10px;
+}
+#leftbox{
+  position: absolute;
+  width: 199px;
+  height: 400px;
+  border-radius: 10PX 0PX 0PX 10PX;
+  background-color: chartreuse;
+
+}
+#leftbox h1{
+  margin-top: 50px;
+  text-align: center;
+  font-size:30PX;
+  color:orangered;
+  font-weight: 700;
+  letter-spacing: 3px;
+
+}
+#pgtbox{
+  text-align: center;
+  display: grid;
+  place-content: center;
+  min-height: 30vh;
+
+}
+#pgtbox h2{
+  font-size:25PX;
+  font-weight: 500;
+  margin: 20px 0px;
+}
+#mainbox #contentbox{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 60vw;
+  min-height: 50vh;
+
+}
+#contentbox input{
+  margin: 10px 0px;
+  width: 300px;
+  height:30px;
+  padding: 10px;
+  outline: none;
+  border: 0;
+  border-radius: 25px;
+  font-size: 15PX;
+}
+#contentbox button{
+  height: 40px;
+  width: 150px;
+  margin-top: 10px;
+  padding: 0px 10px;
+  background-color: rgb(247, 160, 0);
+  color: white;
+  border: 0;
+  outline: none;
+  font-size: medium;
+  font-weight: 900;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.showresults{
+  position: absolute;
+  bottom: 1px;
+  width: 199px;
+  height: 60px;
+  background-color: rgb(250, 187, 187);
+  border-radius: 0px 0px 0px 10px;
+}
+.showresults h2{
+  text-align: center;
+  line-height: 50px;
+  font-size: 20PX;
+  color: rgb(63, 54, 3);
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+h1{
+  text-align: center;
+}
